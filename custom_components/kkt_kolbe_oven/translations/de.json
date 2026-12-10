@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "KKT Kolbe Backofen einrichten",
+        "description": "Geben Sie die Informationen Ihres Backofens ein.",
+        "data": {
+          "device_id": "Geräte-ID",
+          "local_key": "Local Key",
+          "ip_address": "IP-Adresse",
+          "name": "Name (optional)"
+        }
+      },
+      "reconfigure": {
+        "title": "KKT Kolbe Backofen neu konfigurieren",
+        "description": "IP-Adresse oder Local Key ändern (z. B. nach neuem Koppeln oder neuer IP).",
+        "data": {
+          "ip_address": "IP-Adresse",
+          "local_key": "Local Key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen. Überprüfen Sie IP-Adresse, Device ID und Local Key.",
+      "invalid_auth": "Der Backofen antwortet, aber der Local Key passt nicht.",
+      "unknown": "Ein unbekannter Fehler ist aufgetreten."
+    },
+    "abort": {
+      "already_configured": "Dieses Gerät ist bereits konfiguriert.",
+      "reconfigure_successful": "Die Einstellungen wurden gespeichert."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "state": {
+          "off": "Aus",
+          "heating": "Heizt"
+        }
+      }
+    }
+  }
+}

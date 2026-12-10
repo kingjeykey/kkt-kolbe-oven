@@ -1,0 +1,13 @@
+{
+  "domain": "kkt_kolbe_oven",
+  "name": "KKT Kolbe Oven",
+  "codeowners": ["@kingjeykey"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/kingjeykey/kkt-kolbe-oven",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/kingjeykey/kkt-kolbe-oven/issues",
+  "requirements": ["tinytuya==1.14.0"],
+  "version": "1.4.1"
+}

@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up KKT Kolbe oven",
+        "description": "Enter the details of your oven.",
+        "data": {
+          "device_id": "Device ID",
+          "local_key": "Local key",
+          "ip_address": "IP address",
+          "name": "Name (optional)"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure KKT Kolbe oven",
+        "description": "Change the IP address or local key (e.g. after re-pairing or a new IP).",
+        "data": {
+          "ip_address": "IP address",
+          "local_key": "Local key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect. Check IP address, device ID and local key.",
+      "invalid_auth": "The oven answers, but the local key is wrong.",
+      "unknown": "An unknown error occurred."
+    },
+    "abort": {
+      "already_configured": "This device is already configured.",
+      "reconfigure_successful": "The settings were saved."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "state": {
+          "off": "Off",
+          "heating": "Heating"
+        }
+      }
+    }
+  }
+}
